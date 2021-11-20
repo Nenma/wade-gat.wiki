@@ -1,1 +1,1 @@
-Welcome to the wade-gat wiki!
+# Check here for project progress!
