@@ -8,4 +8,4 @@
 - added Scholarly HTML Technical Report
 
 ### 24.11.2021:
-- designed a UI in Figma
+- designed UI in Figma
